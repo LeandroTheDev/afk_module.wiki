@@ -2,7 +2,7 @@
 You can check the configurations section [here](), to view what each configuration does
 
 ### Using AFK Module as Server Owner
-Just add the mod inside the mods folder for you server, launch one time and the configurations will be created inside the server data folder, ``ModConfig/AFKModule/config/base.json``
+Just add the mod inside the mods folder for your server, launch one time and the configurations will be created inside the server data folder, ``ModConfig/AFKModule/config/base.json``
 
 ### Using AFK Module as Developer
 Create your own mod and import the ``AFKModule.dll`` in the mod csproj
