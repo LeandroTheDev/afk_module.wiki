@@ -1,5 +1,5 @@
 ### Configurations
-You can check the configurations section [here](), to view what each configuration does
+You can check the configurations section [here](https://github.com/LeandroTheDev/afk_module/wiki/Configurations), to view what each configuration does
 
 ### Using AFK Module as Server Owner
 Just add the mod inside the mods folder for your server, launch one time and the configurations will be created inside the server data folder, ``ModConfig/AFKModule/config/base.json``
